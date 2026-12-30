@@ -35,7 +35,3 @@ jobs:
           name: quran-metro-apk
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-
-          name: quran-metro-apk
-          path: app/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
