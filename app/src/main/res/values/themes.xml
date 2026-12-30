@@ -1,0 +1,9 @@
+<resources>
+    <!-- Only what shows before Compose draws its first frame. -->
+    <style name="Theme.QuranMetro" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/midnight</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="midnight">#0B1622</color>
+</resources>
